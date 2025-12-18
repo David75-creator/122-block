@@ -1,0 +1,205 @@
+&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;hy&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;UTF-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+&lt;title&gt;Ալեքսանդր Բլոկի անվան 122 հիմնական դպրոց&lt;/title&gt;
+&lt;style&gt;
+body {
+font-family: Arial, sans-serif;
+margin: 0;
+padding: 0;
+background-color: #f4f4f4;
+color: #333;
+line-height: 1.6;
+}
+header {
+background-color: #004d99;
+color: white;
+padding: 20px;
+text-align: center;
+position: relative;
+}
+header::before {
+content: &quot;&quot;;
+background-image:
+url(&#39;https://www.primeminister.am/files/pics/2023/11/27/41748.jpg&#39;);
+background-size: cover;
+background-position: center;
+position: absolute;
+
+top: 0; left: 0; right: 0; bottom: 0;
+opacity: 0.4;
+z-index: 0;
+}
+header &gt; * {
+position: relative;
+z-index: 1;
+}
+header h1 {
+margin: 0;
+font-size: 2.8em;
+}
+header p {
+font-size: 1.3em;
+margin-top: 15px;
+}
+nav {
+background-color: #333;
+padding: 15px;
+text-align: center;
+}
+nav a {
+color: white;
+margin: 0 20px;
+text-decoration: none;
+font-weight: bold;
+font-size: 1.1em;
+}
+nav a:hover {
+
+color: #00aaff;
+}
+section {
+padding: 40px 20px;
+margin: 20px auto;
+max-width: 1100px;
+background-color: white;
+border-radius: 10px;
+box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+h2 {
+color: #004d99;
+border-bottom: 3px solid #004d99;
+padding-bottom: 10px;
+font-size: 2em;
+}
+.gallery {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 20px;
+margin-top: 20px;
+}
+.gallery img {
+max-width: 300px;
+border-radius: 10px;
+box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+ul {
+
+list-style-type: square;
+padding-left: 30px;
+}
+footer {
+background-color: #333;
+color: white;
+text-align: center;
+padding: 20px;
+margin-top: 40px;
+}
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;header&gt;
+&lt;h1&gt;Ալեքսանդր Բլոկի անվան 122 հիմնական դպրոց&lt;/h1&gt;
+&lt;p&gt;Գիտելիքի, ավանդույթների և մշակույթի միահյուսում&lt;/p&gt;
+&lt;/header&gt;
+
+&lt;nav&gt;
+&lt;a href=&quot;#history&quot;&gt;Պատմություն&lt;/a&gt;
+&lt;a href=&quot;#about&quot;&gt;Մեր մասին&lt;/a&gt;
+&lt;a href=&quot;#education&quot;&gt;Կրթական ծրագրեր&lt;/a&gt;
+&lt;a href=&quot;#gallery&quot;&gt;Ֆոտոշարք&lt;/a&gt;
+&lt;a href=&quot;#news&quot;&gt;Նորություններ&lt;/a&gt;
+&lt;a href=&quot;#contact&quot;&gt;Կապ&lt;/a&gt;
+&lt;/nav&gt;
+
+&lt;section id=&quot;history&quot;&gt;
+&lt;h2&gt;Պատմություն&lt;/h2&gt;
+&lt;p&gt;Թիվ 122 դպրոցն առաջին անգամ իր հյուրընկալ դռները բացեց 1961 թվականին։ 1981
+թվականին դպրոցի 20-ամյակի տոնակատարության կապակցությամբ այն անվանակոչվել է ի պատիվ ռուս
+մեծ բանաստեղծ Ալեքսանդր Բլոկի։&lt;/p&gt;
+&lt;p&gt;2006 թվականից գործում են ռուսերենով ուսուցմամբ դասարաններ։ Դպրոցը Հայաստանի
+տասնհինգ լավագույն դպրոցների շարքում զբաղեցնում է առաջատար տեղերից մեկը։&lt;/p&gt;
+&lt;/section&gt;
+
+&lt;section id=&quot;about&quot;&gt;
+&lt;h2&gt;Մեր մասին&lt;/h2&gt;
+&lt;p&gt;2012 թվականից դպրոցն իրականացնում է ներառական կրթության ծրագիր։ Սովորողների հետ
+աշխատող հոգեբանը, լոգոպեդը, ուսուցիչ-մանկավարժը, հատուկ և սոցիալական մանկավարժները
+ցուցաբերում են բարձր մասնագիտական, որակավորված օգնություն:&lt;/p&gt;
+&lt;p&gt;Մեր ուսուցիչները հետևում են ժամանակին և շրջում տեղեկատվական տարածքում: Դպրոցն ուժեղ
+է իր ավանդույթներով, և դպրոցի պատերի ներսում տեղի ունեցող տարաբնույթ միջոցառումներն ու գործող
+ուսումնական խմբակները մեր աշակերտների կյանքն ավելի պայծառ են դարձնում, իսկ ուսումնական
+գործընթացն ավելի հետաքրքիր ու բազմազան:&lt;/p&gt;
+&lt;p&gt;Երևանի Ալ. Բլոկի անվան հ. 122 հիմնական դպրոցի ներաշխարհը կազմված է ռուսական
+մշակույթի և հայկական ազգային ավանդույթների սերտ միահյուսումից։ Ուսուցիչները և սովորողները
+հարգում են երկու երկրների առանձնահատկությունները: Ուսուցման ընթացքում ռուսերենով ուսուցմամբ
+դասարանների սովորողներին հաջողվում է խորանալ Հայաստանի պատմության մեջ, ուսումնասիրել
+աշխարհի հնագույն լեզուներից մեկը և ծանոթանալ երկրի գլխավոր կրոնի՝ քրիստոնեության
+առանձնահատկությունների։&lt;/p&gt;
+&lt;/section&gt;
+
+&lt;section id=&quot;education&quot;&gt;
+&lt;h2&gt;Կրթական ծրագրեր&lt;/h2&gt;
+&lt;p&gt;Մենք առաջարկում ենք բարձրորակ հիմնական կրթություն՝ ներառյալ հայերենով և ռուսերենով
+ուսուցմամբ դասարաններ, ներառական կրթություն և բազմազան խմբակներ:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Հայոց լեզու և գրականություն&lt;/li&gt;
+
+&lt;li&gt;Ռուսաց լեզու և գրականություն&lt;/li&gt;
+&lt;li&gt;Մաթեմատիկա&lt;/li&gt;
+&lt;li&gt;Անգլերեն&lt;/li&gt;
+&lt;li&gt;Պատմություն և հասարակագիտություն&lt;/li&gt;
+&lt;li&gt;Բնական գիտություններ&lt;/li&gt;
+&lt;li&gt;Ֆիզիկական կրթություն&lt;/li&gt;
+&lt;li&gt;Երաժշտություն և արվեստ&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+
+&lt;section id=&quot;gallery&quot;&gt;
+&lt;h2&gt;Ֆոտոշարք&lt;/h2&gt;
+&lt;p&gt;Դպրոցի շենքը և միջոցառումները:&lt;/p&gt;
+&lt;div class=&quot;gallery&quot;&gt;
+&lt;img src=&quot;https://www.primeminister.am/files/pics/2023/11/27/41748.jpg&quot; alt=&quot;Դպրոցի
+շենքը 2023 թվականին&quot;&gt;
+&lt;img src=&quot;https://iravaban.net/wp-content/uploads/2024/03/Blok.jpg&quot; alt=&quot;Դպրոցի
+շենքը&quot;&gt;
+&lt;img
+src=&quot;https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1269120121890016&quot;
+alt=&quot;Դպրոցի միջոցառում&quot;&gt;
+&lt;img
+src=&quot;https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=4812606852193240&quot;
+alt=&quot;Դպրոցի տեսարան&quot;&gt;
+&lt;/div&gt;
+&lt;p&gt;Նշում: Ձեր տրամադրած լուսանկարը (հավանաբար նախագիծ կամ նոր շենքի մոդել) շատ նման է
+իրական շենքին, որը վերակառուցվել է վերջին տարիներին:&lt;/p&gt;
+&lt;/section&gt;
+
+&lt;section id=&quot;news&quot;&gt;
+
+&lt;h2&gt;Նորություններ&lt;/h2&gt;
+&lt;p&gt;Այստեղ կարող եք տեղադրել դպրոցի վերջին նորությունները, միջոցառումները և աշակերտների
+ձեռքբերումները:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Դեկտեմբեր 2025:&lt;/strong&gt; Ամանորյա տոնակատարություններ և խմբակների
+ցուցադրություններ:&lt;/p&gt;
+&lt;/section&gt;
+
+&lt;section id=&quot;contact&quot;&gt;
+&lt;h2&gt;Կապ&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Հասցե:&lt;/strong&gt; Երևան, Արզումանյան փողոց 5&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Հեռախոս:&lt;/strong&gt; +374 10 45-97-10 (թարմացված տվյալներով)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Էլ. փոստ:&lt;/strong&gt; info@blok122.am&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Պաշտոնական կայք:&lt;/strong&gt; &lt;a href=&quot;https://yerevan122.schoolsite.am/&quot;
+target=&quot;_blank&quot;&gt;yerevan122.schoolsite.am&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+
+&lt;footer&gt;
+&lt;p&gt;&amp;copy; 2025 Ալեքսանդր Բլոկի անվան 122 հիմնական դպրոց: Բոլոր իրավունքները
+պաշտպանված են:&lt;/p&gt;
+&lt;/footer&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
